@@ -1,7 +1,7 @@
 
 import './App.css'
 import { ChatGroq } from '@langchain/groq';
-import { ChatPromptTemplate, PromptTemplate } from '@langchain/core/prompts';
+import { ChatPromptTemplate } from '@langchain/core/prompts';
 import { StringOutputParser } from '@langchain/core/output_parsers';
 
 import { useState } from 'react';
